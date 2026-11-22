@@ -155,9 +155,62 @@
       font-size: 12px;
     }
 
+    .hero-links {
+      align-items: center;
+    }
+
     .hero-links a {
       border-bottom: 1px solid var(--text);
       padding-bottom: 4px;
+    }
+
+    .hero-links a.btn-primary,
+    a.btn-primary {
+      display: inline-block;
+      background: var(--text);
+      color: var(--bg);
+      border: 1px solid var(--text);
+      padding: 13px 18px;
+      font-family: "DM Mono", monospace;
+      font-size: 12px;
+      letter-spacing: 0.02em;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .hero-links a.btn-primary:hover,
+    a.btn-primary:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .hero-availability {
+      margin: 18px 0 0;
+      max-width: 560px;
+      font-size: 14px;
+      color: var(--text);
+      border-left: 2px solid var(--accent);
+      padding-left: 12px;
+    }
+
+    .principles.services {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-meta {
+      margin-top: 18px;
+      font-family: "DM Mono", monospace;
+      font-size: 11px;
+      color: var(--text);
+    }
+
+    .contact-cta {
+      margin-bottom: 28px;
+    }
+
+    @media (max-width: 640px) {
+      .principles.services {
+        grid-template-columns: 1fr;
+      }
     }
 
     .portrait {
@@ -1183,6 +1236,7 @@
 
 
   <nav class="nav-links">
+    <a href="#services">Services</a>
     <a href="#work">Work</a>
     <a href="#approach">Approach</a>
     <a href="#experience">Experience</a>
@@ -1202,21 +1256,32 @@
   <div class="container hero-grid">
 
     <div>
-      <div class="eyebrow">AI / Systems / Product Engineering</div>
+      <div class="eyebrow">Independent engineer / AI systems / End-to-end software</div>
 
-      <h1>I build systems that work in the real world.</h1>
+      <h1>I build AI systems and software that work in the real world.</h1>
 
       <p class="hero-copy">
-        I've spent the last 9 years designing and shipping production software
-        across AI, distributed systems, data platforms, observability, and
-        developer infrastructure. I take ambiguous problems from problem
+        I'm an independent engineer with 9 years of designing and shipping
+        production software: AI workflows, full-stack products, dashboards,
+        data platforms and deployment infrastructure. I take a problem from
         definition → architecture → implementation → production, and stay
         close to the people actually using what I build.
       </p>
 
+      <p class="hero-availability">
+        Available for contract and project work. Based in the UAE, working
+        with teams across the Gulf, Europe and the US.
+      </p>
+
       <div class="hero-links">
+        <a
+          class="btn-primary"
+          href="https://cal.com/varun-deshpande-uy4m4r/30min"
+          target="_blank"
+          rel="noopener"
+        >BOOK A 30-MIN CALL →</a>
         <a href="mailto:varun.vd51@gmail.com">EMAIL</a>
-        <a href="https://github.com/varunvd" target="_blank" rel="noopener">GITHUB</a>
+        <a href="https://www.linkedin.com/in/varunvd/" target="_blank" rel="noopener">LINKEDIN</a>
       </div>
     </div>
 
@@ -1266,13 +1331,86 @@
 
 </div>
 
+<!-- SERVICES -->
+
+<section id="services">
+  <div class="container">
+
+    <div class="section-header">
+      <div class="section-label">01 / Services</div>
+
+      <div>
+        <h2 class="section-title">
+          What I can do for you.
+        </h2>
+
+        <p class="section-intro">
+          AI is one part of what I build. I also design and ship complete
+          software: products, dashboards, data platforms and the
+          infrastructure that runs them. Every engagement starts with a
+          call about the problem.
+        </p>
+      </div>
+    </div>
+
+    <div class="principles services">
+
+      <div class="principle">
+        <div class="principle-number">01</div>
+        <h3>AI systems, prototype to production</h3>
+        <p>
+          Turn an AI idea or a fragile demo into a dependable product
+          feature: context retrieval, agents and tools, validation and
+          guardrails, human review, monitoring and deployment.
+        </p>
+        <div class="service-meta">Fixed-scope build · typically 4–6 weeks</div>
+      </div>
+
+      <div class="principle">
+        <div class="principle-number">02</div>
+        <h3>End-to-end software development</h3>
+        <p>
+          Full-stack products built from scratch: web applications, APIs,
+          analytics dashboards, data pipelines and deployment tooling.
+          Architecture, backend, frontend, cloud and launch, handled by
+          one engineer.
+        </p>
+        <div class="service-meta">Project-based · scoped together</div>
+      </div>
+
+      <div class="principle">
+        <div class="principle-number">03</div>
+        <h3>Architecture and AI audit</h3>
+        <p>
+          A focused review of an existing system or AI feature:
+          reliability, performance, cost and scalability. You get a
+          written assessment and a prioritised plan your team can act on.
+        </p>
+        <div class="service-meta">Review + written plan · 1–2 weeks</div>
+      </div>
+
+      <div class="principle">
+        <div class="principle-number">04</div>
+        <h3>Contract senior engineer</h3>
+        <p>
+          Embedded in your team to lead or accelerate delivery across AI,
+          backend, data and platform work, from design through production.
+        </p>
+        <div class="service-meta">Embedded contract · 3–6 months</div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
 <!-- WORK -->
 
 <section id="work">
   <div class="container">
 
     <div class="section-header">
-      <div class="section-label">01 / Selected work</div>
+      <div class="section-label">02 / Selected work</div>
 
       <div>
         <h2 class="section-title">
@@ -2026,7 +2164,7 @@
   <div class="container">
 
     <div class="section-header">
-      <div class="section-label">02 / Approach</div>
+      <div class="section-label">03 / Approach</div>
 
       <div>
         <h2 class="section-title">
@@ -2109,7 +2247,7 @@
   <div class="container">
 
     <div class="section-header">
-      <div class="section-label">03 / Experience</div>
+      <div class="section-label">04 / Experience</div>
 
       <div>
         <h2 class="section-title">
@@ -2191,7 +2329,7 @@
   <div class="container">
 
     <div class="section-header">
-      <div class="section-label">04 / Toolkit</div>
+      <div class="section-label">05 / Toolkit</div>
 
       <div>
         <h2 class="section-title">
@@ -2269,20 +2407,30 @@
     <div class="contact-grid">
 
       <div>
-        <div class="section-label">05 / Contact</div>
+        <div class="section-label">06 / Contact</div>
 
         <h2>
-          I’m available for engineering work.
+          Let’s talk about your project.
         </h2>
 
         <p class="contact-copy">
-          Full-time roles, contracts, consulting or project work.
-          If you need someone who can take a problem from architecture
-          through production, get in touch.
+          I take on contract and project work: AI systems, end-to-end
+          software builds, data platforms and architecture reviews.
+          Book a 30-minute call. We’ll talk through the problem, and
+          I’ll follow up with a proposed scope and timeline.
         </p>
       </div>
 
       <div>
+        <div class="contact-cta">
+          <a
+            class="btn-primary"
+            href="https://cal.com/varun-deshpande-uy4m4r/30min"
+            target="_blank"
+            rel="noopener"
+          >BOOK A 30-MIN CALL →</a>
+        </div>
+
         <a
           class="contact-email"
           href="mailto:varun.vd51@gmail.com"
@@ -2292,11 +2440,11 @@
 
         <div class="contact-links">
           <a
-            href="https://github.com/varunvd"
+            href="https://www.linkedin.com/in/varunvd/"
             target="_blank"
             rel="noopener"
           >
-            GITHUB ↗
+            LINKEDIN ↗
           </a>
         </div>
       </div>
