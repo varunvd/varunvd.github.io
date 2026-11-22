@@ -5,11 +5,26 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Varun Deshpande — Systems / AI / Engineering</title>
+  <title>Varun Deshpande — Freelance AI and Software Engineer | UAE and Remote</title>
   <meta
     name="description"
-    content="Varun Deshpande builds production systems across AI, distributed systems, data platforms, observability, and developer infrastructure."
+    content="Freelance AI and software engineer based in the UAE. I build production AI systems and end-to-end software for clients in the UAE, Europe and the US, on-site or remote."
   />
+
+  <link rel="canonical" href="https://varundeshpande.dev/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://varundeshpande.dev/" />
+  <meta property="og:site_name" content="Varun Deshpande" />
+  <meta property="og:title" content="Varun Deshpande — Freelance AI and Software Engineer" />
+  <meta property="og:description" content="Freelance AI and software engineer based in the UAE. I build production AI systems and end-to-end software for clients in the UAE, Europe and the US, on-site or remote." />
+  <meta property="og:image" content="https://varundeshpande.dev/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Varun Deshpande — Freelance AI and Software Engineer" />
+  <meta name="twitter:description" content="Freelance AI and software engineer based in the UAE. I build production AI systems and end-to-end software for clients in the UAE, Europe and the US, on-site or remote." />
+  <meta name="twitter:image" content="https://varundeshpande.dev/og.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -205,6 +220,62 @@
 
     .contact-cta {
       margin-bottom: 28px;
+    }
+
+    .nav-links {
+      align-items: center;
+    }
+
+    .nav-links a.nav-cta {
+      color: var(--text);
+      border: 1px solid var(--text);
+      padding: 7px 12px;
+    }
+
+    .nav-links a.nav-cta:hover {
+      background: var(--text);
+      color: var(--bg);
+    }
+
+    .subhead {
+      margin: 0 0 24px;
+      font-size: 22px;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+    }
+
+    .principles.process {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .experience-years,
+    .experience-legal {
+      margin-top: 6px;
+      font-family: "DM Mono", monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 900px) {
+      .principles.process {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav-links a.nav-cta {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .principles.process {
+        grid-template-columns: 1fr;
+      }
+
+      .experience-years {
+        margin-bottom: 10px;
+      }
     }
 
     @media (max-width: 640px) {
@@ -1241,6 +1312,7 @@
     <a href="#approach">Approach</a>
     <a href="#experience">Experience</a>
     <a href="#contact">Contact</a>
+    <a class="nav-cta" href="https://cal.com/varun-deshpande-uy4m4r/30min" target="_blank" rel="noopener">Book a call</a>
   </nav>
 </div>
 
@@ -1256,12 +1328,12 @@
   <div class="container hero-grid">
 
     <div>
-      <div class="eyebrow">Independent engineer / AI systems / End-to-end software</div>
+      <div class="eyebrow">Freelance engineer / AI systems / End-to-end software</div>
 
       <h1>I build AI systems and software that work in the real world.</h1>
 
       <p class="hero-copy">
-        I'm an independent engineer with 9 years of designing and shipping
+        I'm a freelance engineer with 9 years of designing and shipping
         production software: AI workflows, full-stack products, dashboards,
         data platforms and deployment infrastructure. I take a problem from
         definition → architecture → implementation → production, and stay
@@ -1269,8 +1341,8 @@
       </p>
 
       <p class="hero-availability">
-        Available for contract and project work. Based in the UAE, working
-        with teams across the Gulf, Europe and the US.
+        Available for contract and project work. Based in the UAE: on-site
+        or remote for UAE clients, remote for Europe and the US.
       </p>
 
       <div class="hero-links">
@@ -1326,7 +1398,7 @@
   <div class="metric">
     <div class="metric-label">Product performance</div>
     <div class="metric-value">95%</div>
-    <div class="metric-detail">Survey load-time reduction</div>
+    <div class="metric-detail">Inbox and survey load-time reduction</div>
   </div>
 
 </div>
@@ -1421,6 +1493,12 @@
           A selection of systems I've designed and shipped. The common thread
           is taking a messy real-world workflow and turning it into software
           that people can actually depend on.
+        </p>
+
+        <p class="section-intro" style="margin-top: 14px;">
+          These are systems I led or built in previous roles. The products
+          belong to those companies; the engineering behind them is what
+          I bring to your project.
         </p>
       </div>
     </div>
@@ -1729,8 +1807,8 @@
           </p>
 
           <div class="case-result">
-            <strong>Requirement → executable test</strong>
-            <span>AI-assisted verification workflow</span>
+            <strong>Half a day → 30 minutes</strong>
+            <span>to write a test · ~500 tests by ~30 developers</span>
           </div>
         </div>
       </div>
@@ -1758,6 +1836,12 @@
           through creating the prerequisite data. Once the environment is
           ready, the system generates the Playwright test specification.
           Tests can then run daily or inside a CI/CD pipeline.
+        </p>
+
+        <p>
+          Around <strong>30 developers</strong> used the workflow to produce
+          roughly <strong>500 tests</strong>. Writing a test went from about
+          half a day to about 30 minutes.
         </p>
 
         <div class="architecture">
@@ -1863,8 +1947,8 @@
           </p>
 
           <div class="case-result">
-            <strong>100K rows</strong>
-            <span>average per API call</span>
+            <strong>3-month bottleneck, solved in a week</strong>
+            <span>bulk actions on ~100,000 reviews in one operation</span>
           </div>
         </div>
       </div>
@@ -1880,10 +1964,12 @@
         </p>
 
         <p>
-          The existing implementation had grown into a collection of filters
-          and separate ticket-type implementations. The key architectural
-          decision was to separate <strong>selection</strong> from
-          <strong>execution</strong>.
+          The existing implementation was tangled. State lived across many
+          frontend files, and the backend logic was spread across separate
+          APIs for each feedback type, so there was no single place to
+          implement a bulk action. The problem had been open for more than
+          three months. The key architectural decision was to separate
+          <strong>selection</strong> from <strong>execution</strong>.
         </p>
 
         <p>
@@ -1897,6 +1983,12 @@
           operation, the backend retrieves the materialized IDs and performs
           the resolve or unresolve operation without repeating the expensive
           selection work.
+        </p>
+
+        <p>
+          Because the operation changes customer data at scale, it shipped
+          with permission checks, logging and a rollback path. The work was
+          delivered in about a week.
         </p>
 
         <div class="architecture">
@@ -2036,13 +2128,72 @@
       </div>
     </article>
 
-    <!-- CLUSTER MANAGER -->
+    <!-- PERFORMANCE -->
 
     <article class="case">
 
       <div class="case-top">
         <div>
           <div class="case-number">05</div>
+        </div>
+
+        <div>
+          <h3 class="case-title">Performance Engineering</h3>
+
+          <p class="case-subtitle">
+            Making a slow inbox and survey product feel instant.
+          </p>
+
+          <div class="case-result">
+            <strong>95%</strong>
+            <span>load-time reduction across inbox and surveys</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-content">
+
+        <p>
+          The inbox and survey screens were among the most used parts of the
+          product, and they had become slow as data grew. I worked through
+          the full request path, from the database to the response payload,
+          rather than tuning a single query.
+        </p>
+
+        <p>
+          On the database side, I rewrote joins, created the indexes the
+          workload actually needed, removed transformations inside
+          <code>SELECT</code> statements that prevented index use, cleaned
+          up unused and harmful indexes, and tuned autovacuum so tables
+          stayed healthy under constant writes.
+        </p>
+
+        <p>
+          On the API side, I reduced payload sizes and moved pagination from
+          offset-based to <strong>cursor-based</strong>, so deep pages cost
+          the same as the first one. Together these changes cut load times
+          by about <strong>95%</strong>.
+        </p>
+
+        <div class="case-tags">
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Query Optimization</span>
+          <span class="tag">Indexing</span>
+          <span class="tag">Cursor Pagination</span>
+          <span class="tag">Autovacuum</span>
+          <span class="tag">API Design</span>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- CLUSTER MANAGER -->
+
+    <article class="case">
+
+      <div class="case-top">
+        <div>
+          <div class="case-number">06</div>
         </div>
 
         <div>
@@ -2097,7 +2248,7 @@
 
       <div class="case-top">
         <div>
-          <div class="case-number">06</div>
+          <div class="case-number">07</div>
         </div>
 
         <div>
@@ -2237,6 +2388,48 @@
 
     </div>
 
+    <h3 class="subhead">How an engagement runs.</h3>
+
+    <div class="principles process">
+
+      <div class="principle">
+        <div class="principle-number">01</div>
+        <h3>Intro call</h3>
+        <p>
+          A 30-minute call about your problem, your constraints and what
+          a good outcome looks like.
+        </p>
+      </div>
+
+      <div class="principle">
+        <div class="principle-number">02</div>
+        <h3>Proposal</h3>
+        <p>
+          A written scope and timeline within two working days of the call.
+        </p>
+      </div>
+
+      <div class="principle">
+        <div class="principle-number">03</div>
+        <h3>Build</h3>
+        <p>
+          A weekly demo and written updates, so you always know where
+          things stand. Remote, or on-site in the UAE.
+        </p>
+      </div>
+
+      <div class="principle">
+        <div class="principle-number">04</div>
+        <h3>Handover</h3>
+        <p>
+          Source code in your repository, documentation and a walkthrough
+          session. Two weeks of fixes are included, with ongoing support
+          available separately.
+        </p>
+      </div>
+
+    </div>
+
   </div>
 </section>
 
@@ -2251,12 +2444,12 @@
 
       <div>
         <h2 class="section-title">
-          Where I've built.
+          Who I've delivered for.
         </h2>
 
         <p class="section-intro">
-          Across product engineering, data platforms, enterprise systems,
-          observability and AI.
+          Nine years across product companies, consulting for Fortune 500
+          clients and enterprise banking.
         </p>
       </div>
     </div>
@@ -2266,8 +2459,10 @@
       <div class="experience">
         <div>
           <div class="experience-company">
-            Merchant Management Solutions
+            Momos
           </div>
+          <div class="experience-legal">Merchant Management Solutions</div>
+          <div class="experience-years">2022 – 2026</div>
         </div>
 
         <p class="experience-description">
@@ -2282,11 +2477,13 @@
           <div class="experience-company">
             Rakuten
           </div>
+          <div class="experience-years">2021 – 2022</div>
         </div>
 
         <p class="experience-description">
           Observability infrastructure, synthetic monitoring, database
-          monitoring and telemetry systems supporting global engineering teams.
+          monitoring and telemetry systems supporting more than 100 global
+          engineering teams.
         </p>
       </div>
 
@@ -2295,12 +2492,15 @@
           <div class="experience-company">
             The Math Company
           </div>
+          <div class="experience-years">2019 – 2021</div>
         </div>
 
         <p class="experience-description">
-          Built production data and deployment systems for enterprise clients,
-          including Walmart, with a focus on self-service platforms and
-          operational automation.
+          Consulting delivery for Fortune 500 clients, including
+          <strong>Walmart</strong> and <strong>Mars</strong>: a self-service
+          deployment platform for data science teams, brand-monitoring
+          dashboards and alerting, and an executive analytics platform.
+          I worked with client teams directly and trained them on adoption.
         </p>
       </div>
 
@@ -2309,11 +2509,13 @@
           <div class="experience-company">
             Oracle
           </div>
+          <div class="experience-years">2017 – 2019</div>
         </div>
 
         <p class="experience-description">
           Core settlement systems in the banking domain, KYC workflows,
-          React applications and sensitive database migrations.
+          React applications and sensitive database migrations for
+          regulated production environments.
         </p>
       </div>
 
