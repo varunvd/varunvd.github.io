@@ -262,9 +262,16 @@
       }
     }
 
+    /* On narrow screens the section links don't fit at a readable size,
+       so the header keeps only the brand and the call-to-action. */
     @media (max-width: 760px) {
-      .nav-links a.nav-cta {
+      .nav-links a:not(.nav-cta) {
         display: none;
+      }
+
+      .nav-links a.nav-cta {
+        font-size: 12px;
+        padding: 11px 14px;
       }
     }
 
@@ -875,11 +882,6 @@
         font-size: 11px;
       }
 
-      .nav-links {
-        gap: 13px;
-        font-size: 9px;
-      }
-
       .hero {
         padding: 62px 0 55px;
       }
@@ -1264,11 +1266,6 @@
 
       .container {
         width: calc(100% - 24px);
-      }
-
-      .nav-links {
-        gap: 9px;
-        font-size: 8px;
       }
 
       .brand {
